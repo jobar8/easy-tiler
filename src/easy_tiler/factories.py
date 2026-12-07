@@ -11,12 +11,12 @@ from numpy.random._generator import Generator
 from easy_tiler import (
     ArcTile,
     ArrowTile,
-    BumpTile,
     CairoTile,
     CircleTile,
     CornerTile,
     DoughnutTile,
     PentagonTile,
+    PetalTile,
     PuckTile,
     RectangleTile,
     RegularPolygonTile,
@@ -46,7 +46,7 @@ _TILE_CLASSES: dict[str, type[TileBase]] = {
     'rectangle': RectangleTile,
     'triangle': TriangleTile,
     'corner': CornerTile,
-    'bump': BumpTile,
+    'petal': PetalTile,
 }
 
 # Names that can be passed straight through to a TileConfig.

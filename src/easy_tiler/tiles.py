@@ -301,8 +301,8 @@ class RileyTile(TileBase):
         ctx.line_to(wh, 0)
 
 
-class BumpTile(TileBase):
-    """Draw a tile with two bumps."""
+class PetalTile(TileBase):
+    """Draw a tile that looks like a petal."""
 
     defaults: ClassVar[dict[str, Any]] = {'radius': 1.0}
 
