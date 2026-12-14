@@ -111,7 +111,9 @@ class TileBase(abc.ABC):
                 setattr(self.config, name, value)
 
         if self.rotation_offset:
-            self.config.rotation_index = (self.config.rotation_index + self.rotation_offset) % self.config.max_rotations
+            self.config.rotation_index = (
+                self.config.rotation_index + self.rotation_offset
+            ) % self.config.max_rotations
 
     def _value(self, g: TileConfig, name: str) -> Any:
         """Return the effective value of a config parameter."""
