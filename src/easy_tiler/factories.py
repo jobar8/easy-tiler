@@ -3,9 +3,11 @@
 import random
 from collections.abc import Callable
 from dataclasses import fields
+from pathlib import Path
 from typing import Any
 
 import numpy as np
+import yaml
 from numpy.random._generator import Generator
 
 from easy_tiler import (
@@ -219,6 +221,41 @@ def make_sequence_factory(
         )
 
     return factory
+
+
+def make_douat_factory(
+    tile_type: str = 'polygon',
+    tile_sequence: int = 1,
+    sequence_length: int = 4,
+    primary_color: tuple[float, float, float, float] | list[str] | str = 'random',
+    secondary_color: tuple[float, float, float, float] | list[str] | str = 'random',
+    palette: str = 'Standard',
+    num_colors: int | None = None,
+    use_seed: bool = True,
+    **kwargs,
+):
+    """Factory for creating horizontal sequences from the Douat pattern file."""
+    pattern_path = (
+        Path(__file__).resolve().parents[2] / 'resources/douat-patterns/douat.yaml'
+    )
+    with pattern_path.open(encoding='utf-8') as pattern_file:
+        patterns = yaml.safe_load(pattern_file)
+
+    letters = patterns[tile_sequence]
+    letter_values = {'A': 0, 'B': 1, 'C': 2, 'D': 3}
+    sequence = [letter_values[letter] for letter in letters]
+
+    return make_sequence_factory(
+        tile_type=tile_type,
+        tile_sequence=sequence,
+        sequence_length=sequence_length,
+        primary_color=primary_color,
+        secondary_color=secondary_color,
+        palette=palette,
+        num_colors=num_colors,
+        use_seed=use_seed,
+        **kwargs,
+    )
 
 
 def make_node_factory(

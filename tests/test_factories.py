@@ -5,6 +5,7 @@ import pytest
 
 from easy_tiler.colors import ColorConfig, CustomPalette
 from easy_tiler.factories import (
+    make_douat_factory,
     make_form_factory,
     make_node_factory,
     make_sequence_factory,
@@ -269,6 +270,26 @@ def test_make_sequence_factory_supports_tile_type(tile_type):
     )
 
     assert isinstance(factory(0, 0), {'cairo': CairoTile, 'pentagon': PentagonTile}[tile_type])
+
+
+@pytest.mark.parametrize(
+    ('sequence_number', 'expected_rotations'),
+    [
+        (1, [0, 0, 0, 0]),
+        (2, [0, 0, 0, 1]),
+        (256, [3, 3, 3, 3]),
+    ],
+)
+def test_make_douat_factory_converts_letters_to_rotations(
+    sequence_number, expected_rotations
+):
+    factory = make_douat_factory(
+        tile_sequence=sequence_number,
+        primary_color='blue',
+        secondary_color='white',
+    )
+
+    assert [factory(x, 0).config.rotation_index for x in range(4)] == expected_rotations
 
 
 @pytest.mark.parametrize('tile_type', ['cairo', 'pentagon'])
