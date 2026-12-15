@@ -6,7 +6,7 @@ from easy_tiler.factories import make_form_factory
 from easy_tiler.grid import Grid
 from easy_tiler.io import save_png, save_svg
 
-cwd = Path(__file__).parent
+cwd = Path(__file__).parents[1]
 
 
 def run_form_demo():

@@ -8,13 +8,13 @@ from easy_tiler.factories import make_node_factory
 from easy_tiler.grid import Grid
 from easy_tiler.io import save_png, save_svg
 
-cwd = Path(__file__).parent
+cwd = Path(__file__).parents[1]
 
 
 def run_node_demo():
     grid = Grid(12, 12, x_size=60, y_size=60)
     factory = make_node_factory(
-        tile_type='bump',
+        tile_type='petal',
         # node_sequence=np.array([[0, 3, 2, 1], [0, 0, 0, 0], [1, 2, 3, 3], [1, 2, 3, 0]]),
         # node_sequence=np.array([[3, 2, 3, 2], [0, 0, 0, 0], [2, 2, 2, 2], [0, 1, 0, 1]]),
         node_sequence=np.array([[3, 0, 3, 0], [2, 1, 2, 1]]),

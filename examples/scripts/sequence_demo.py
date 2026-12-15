@@ -6,14 +6,14 @@ from easy_tiler.factories import make_sequence_factory
 from easy_tiler.grid import Grid
 from easy_tiler.io import save_png, save_svg
 
-cwd = Path(__file__).parent
+cwd = Path(__file__).parents[1]
 
 
 def run_sequence_demo():
     grid = Grid(12, 12, x_size=60, y_size=60)
 
     factory = make_sequence_factory(
-        tile_type='bump',
+        tile_type='petal',
         side_length=0.8,
         # tile_sequence=[1, 0, 2, 3],
         # tile_sequence=[0, 1],
