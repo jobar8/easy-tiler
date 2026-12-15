@@ -13,15 +13,15 @@ def run_douat_demo():
     grid = Grid(12, 12, x_size=60, y_size=60)
 
     factory = make_douat_factory(
-        tile_type='petal',
+        tile_type='riley',
         side_length=0.8,
-        tile_sequence=55,
+        tile_sequence=[55, 56],
         # tile_sequence=[0, 1, 2],
         sequence_length=4,
         # primary_color='blue',
         # primary_color='roll',
-        primary_color='sequence',
-        # primary_color='random',
+        # primary_color='sequence',
+        primary_color='random',
         # primary_color=['red', 'orange', 'orange', 'pink'],
         # secondary_color='roll',
         secondary_color='white',
@@ -29,7 +29,7 @@ def run_douat_demo():
         palette='glasbey_light',
         # palette='Standard',
         num_colors=16,
-        radius=0.5,
+        radius=1.5,
         inner_radius=0.15,
         gridlines=False,
         gridlines_color='black',

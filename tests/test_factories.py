@@ -273,23 +273,24 @@ def test_make_sequence_factory_supports_tile_type(tile_type):
 
 
 @pytest.mark.parametrize(
-    ('sequence_number', 'expected_rotations'),
+    ('pattern_numbers', 'expected_rotations'),
     [
-        (1, [0, 0, 0, 0]),
-        (2, [0, 0, 0, 1]),
-        (256, [3, 3, 3, 3]),
+        ([1], [0, 0, 0, 0]),
+        ([2], [0, 0, 0, 1]),
+        ([256], [3, 3, 3, 3]),
+        ([1, 2], [0, 0, 0, 0, 0, 0, 0, 1]),
     ],
 )
-def test_make_douat_factory_converts_letters_to_rotations(
-    sequence_number, expected_rotations
-):
+def test_make_douat_factory_converts_patterns_to_rotations(pattern_numbers, expected_rotations):
     factory = make_douat_factory(
-        tile_sequence=sequence_number,
+        tile_sequence=pattern_numbers,
         primary_color='blue',
         secondary_color='white',
     )
 
-    assert [factory(x, 0).config.rotation_index for x in range(4)] == expected_rotations
+    assert [factory(x, 0).config.rotation_index for x in range(len(expected_rotations))] == (
+        expected_rotations
+    )
 
 
 @pytest.mark.parametrize('tile_type', ['cairo', 'pentagon'])
