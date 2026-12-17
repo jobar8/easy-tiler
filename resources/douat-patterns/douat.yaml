@@ -1,1279 +1,1279 @@
+0:
+  - A
+  - A
+  - A
+  - A
 1:
   - A
   - A
   - A
-  - A
+  - B
 2:
   - A
   - A
   - A
-  - B
+  - C
 3:
   - A
   - A
   - A
-  - C
+  - D
 4:
   - A
   - A
+  - B
   - A
-  - D
 5:
   - A
   - A
   - B
-  - A
+  - B
 6:
   - A
   - A
   - B
-  - B
+  - C
 7:
   - A
   - A
   - B
-  - C
+  - D
 8:
   - A
   - A
-  - B
-  - D
+  - C
+  - A
 9:
   - A
   - A
   - C
-  - A
+  - B
 10:
   - A
   - A
   - C
-  - B
+  - C
 11:
   - A
   - A
   - C
-  - C
+  - D
 12:
   - A
   - A
-  - C
   - D
+  - A
 13:
   - A
   - A
   - D
-  - A
+  - B
 14:
   - A
   - A
   - D
-  - B
+  - C
 15:
   - A
   - A
   - D
-  - C
+  - D
 16:
   - A
+  - B
   - A
-  - D
-  - D
+  - A
 17:
   - A
   - B
   - A
-  - A
+  - B
 18:
   - A
   - B
   - A
-  - B
+  - C
 19:
   - A
   - B
   - A
-  - C
+  - D
 20:
   - A
   - B
+  - B
   - A
-  - D
 21:
   - A
   - B
   - B
-  - A
+  - B
 22:
   - A
   - B
   - B
-  - B
+  - C
 23:
   - A
   - B
   - B
-  - C
+  - D
 24:
   - A
   - B
-  - B
-  - D
+  - C
+  - A
 25:
   - A
   - B
   - C
-  - A
+  - B
 26:
   - A
   - B
   - C
-  - B
+  - C
 27:
   - A
   - B
   - C
-  - C
+  - D
 28:
   - A
   - B
-  - C
   - D
+  - A
 29:
   - A
   - B
   - D
-  - A
+  - B
 30:
   - A
   - B
   - D
-  - B
+  - C
 31:
   - A
   - B
   - D
-  - C
+  - D
 32:
   - A
-  - B
-  - D
-  - D
+  - C
+  - A
+  - A
 33:
   - A
   - C
   - A
-  - A
+  - B
 34:
   - A
   - C
   - A
-  - B
+  - C
 35:
   - A
   - C
   - A
-  - C
+  - D
 36:
   - A
   - C
+  - B
   - A
-  - D
 37:
   - A
   - C
   - B
-  - A
+  - B
 38:
   - A
   - C
   - B
-  - B
+  - C
 39:
   - A
   - C
   - B
-  - C
+  - D
 40:
   - A
   - C
-  - B
-  - D
+  - C
+  - A
 41:
   - A
   - C
   - C
-  - A
+  - B
 42:
   - A
   - C
   - C
-  - B
+  - C
 43:
   - A
   - C
   - C
-  - C
+  - D
 44:
   - A
   - C
-  - C
   - D
+  - A
 45:
   - A
   - C
   - D
-  - A
+  - B
 46:
   - A
   - C
   - D
-  - B
+  - C
 47:
   - A
   - C
   - D
-  - C
+  - D
 48:
   - A
-  - C
   - D
-  - D
+  - A
+  - A
 49:
   - A
   - D
   - A
-  - A
+  - B
 50:
   - A
   - D
   - A
-  - B
+  - C
 51:
   - A
   - D
   - A
-  - C
+  - D
 52:
   - A
   - D
+  - B
   - A
-  - D
 53:
   - A
   - D
   - B
-  - A
+  - B
 54:
   - A
   - D
   - B
-  - B
+  - C
 55:
   - A
   - D
   - B
-  - C
+  - D
 56:
   - A
   - D
-  - B
-  - D
+  - C
+  - A
 57:
   - A
   - D
   - C
-  - A
+  - B
 58:
   - A
   - D
   - C
-  - B
+  - C
 59:
   - A
   - D
   - C
-  - C
+  - D
 60:
   - A
   - D
-  - C
   - D
+  - A
 61:
   - A
   - D
   - D
-  - A
+  - B
 62:
   - A
   - D
   - D
-  - B
+  - C
 63:
   - A
   - D
   - D
-  - C
+  - D
 64:
+  - B
   - A
-  - D
-  - D
-  - D
+  - A
+  - A
 65:
   - B
   - A
   - A
-  - A
+  - B
 66:
   - B
   - A
   - A
-  - B
+  - C
 67:
   - B
   - A
   - A
-  - C
+  - D
 68:
   - B
   - A
+  - B
   - A
-  - D
 69:
   - B
   - A
   - B
-  - A
+  - B
 70:
   - B
   - A
   - B
-  - B
+  - C
 71:
   - B
   - A
   - B
-  - C
+  - D
 72:
   - B
   - A
-  - B
-  - D
+  - C
+  - A
 73:
   - B
   - A
   - C
-  - A
+  - B
 74:
   - B
   - A
   - C
-  - B
+  - C
 75:
   - B
   - A
   - C
-  - C
+  - D
 76:
   - B
   - A
-  - C
   - D
+  - A
 77:
   - B
   - A
   - D
-  - A
+  - B
 78:
   - B
   - A
   - D
-  - B
+  - C
 79:
   - B
   - A
   - D
-  - C
+  - D
 80:
   - B
+  - B
   - A
-  - D
-  - D
+  - A
 81:
   - B
   - B
   - A
-  - A
+  - B
 82:
   - B
   - B
   - A
-  - B
+  - C
 83:
   - B
   - B
   - A
-  - C
+  - D
 84:
   - B
   - B
+  - B
   - A
-  - D
 85:
   - B
   - B
   - B
-  - A
+  - B
 86:
   - B
   - B
   - B
-  - B
+  - C
 87:
   - B
   - B
   - B
-  - C
+  - D
 88:
   - B
   - B
-  - B
-  - D
+  - C
+  - A
 89:
   - B
   - B
   - C
-  - A
+  - B
 90:
   - B
   - B
   - C
-  - B
+  - C
 91:
   - B
   - B
   - C
-  - C
+  - D
 92:
   - B
   - B
-  - C
   - D
+  - A
 93:
   - B
   - B
   - D
-  - A
+  - B
 94:
   - B
   - B
   - D
-  - B
+  - C
 95:
   - B
   - B
   - D
-  - C
+  - D
 96:
   - B
-  - B
-  - D
-  - D
+  - C
+  - A
+  - A
 97:
   - B
   - C
   - A
-  - A
+  - B
 98:
   - B
   - C
   - A
-  - B
+  - C
 99:
   - B
   - C
   - A
-  - C
+  - D
 100:
   - B
   - C
+  - B
   - A
-  - D
 101:
   - B
   - C
   - B
-  - A
+  - B
 102:
   - B
   - C
   - B
-  - B
+  - C
 103:
   - B
   - C
   - B
-  - C
+  - D
 104:
   - B
   - C
-  - B
-  - D
+  - C
+  - A
 105:
   - B
   - C
   - C
-  - A
+  - B
 106:
   - B
   - C
   - C
-  - B
+  - C
 107:
   - B
   - C
   - C
-  - C
+  - D
 108:
   - B
   - C
-  - C
   - D
+  - A
 109:
   - B
   - C
   - D
-  - A
+  - B
 110:
   - B
   - C
   - D
-  - B
+  - C
 111:
   - B
   - C
   - D
-  - C
+  - D
 112:
   - B
-  - C
   - D
-  - D
+  - A
+  - A
 113:
   - B
   - D
   - A
-  - A
+  - B
 114:
   - B
   - D
   - A
-  - B
+  - C
 115:
   - B
   - D
   - A
-  - C
+  - D
 116:
   - B
   - D
+  - B
   - A
-  - D
 117:
   - B
   - D
   - B
-  - A
+  - B
 118:
   - B
   - D
   - B
-  - B
+  - C
 119:
   - B
   - D
   - B
-  - C
+  - D
 120:
   - B
   - D
-  - B
-  - D
+  - C
+  - A
 121:
   - B
   - D
   - C
-  - A
+  - B
 122:
   - B
   - D
   - C
-  - B
+  - C
 123:
   - B
   - D
   - C
-  - C
+  - D
 124:
   - B
   - D
-  - C
   - D
+  - A
 125:
   - B
   - D
   - D
-  - A
+  - B
 126:
   - B
   - D
   - D
-  - B
+  - C
 127:
   - B
   - D
   - D
-  - C
+  - D
 128:
-  - B
-  - D
-  - D
-  - D
+  - C
+  - A
+  - A
+  - A
 129:
   - C
   - A
   - A
-  - A
+  - B
 130:
   - C
   - A
   - A
-  - B
+  - C
 131:
   - C
   - A
   - A
-  - C
+  - D
 132:
   - C
   - A
+  - B
   - A
-  - D
 133:
   - C
   - A
   - B
-  - A
+  - B
 134:
   - C
   - A
   - B
-  - B
+  - C
 135:
   - C
   - A
   - B
-  - C
+  - D
 136:
   - C
   - A
-  - B
-  - D
+  - C
+  - A
 137:
   - C
   - A
   - C
-  - A
+  - B
 138:
   - C
   - A
   - C
-  - B
+  - C
 139:
   - C
   - A
   - C
-  - C
+  - D
 140:
   - C
   - A
-  - C
   - D
+  - A
 141:
   - C
   - A
   - D
-  - A
+  - B
 142:
   - C
   - A
   - D
-  - B
+  - C
 143:
   - C
   - A
   - D
-  - C
+  - D
 144:
   - C
+  - B
   - A
-  - D
-  - D
+  - A
 145:
   - C
   - B
   - A
-  - A
+  - B
 146:
   - C
   - B
   - A
-  - B
+  - C
 147:
   - C
   - B
   - A
-  - C
+  - D
 148:
   - C
   - B
+  - B
   - A
-  - D
 149:
   - C
   - B
   - B
-  - A
+  - B
 150:
   - C
   - B
   - B
-  - B
+  - C
 151:
   - C
   - B
   - B
-  - C
+  - D
 152:
   - C
   - B
-  - B
-  - D
+  - C
+  - A
 153:
   - C
   - B
   - C
-  - A
+  - B
 154:
   - C
   - B
   - C
-  - B
+  - C
 155:
   - C
   - B
   - C
-  - C
+  - D
 156:
   - C
   - B
-  - C
   - D
+  - A
 157:
   - C
   - B
   - D
-  - A
+  - B
 158:
   - C
   - B
   - D
-  - B
+  - C
 159:
   - C
   - B
   - D
-  - C
+  - D
 160:
   - C
-  - B
-  - D
-  - D
+  - C
+  - A
+  - A
 161:
   - C
   - C
   - A
-  - A
+  - B
 162:
   - C
   - C
   - A
-  - B
+  - C
 163:
   - C
   - C
   - A
-  - C
+  - D
 164:
   - C
   - C
+  - B
   - A
-  - D
 165:
   - C
   - C
   - B
-  - A
+  - B
 166:
   - C
   - C
   - B
-  - B
+  - C
 167:
   - C
   - C
   - B
-  - C
+  - D
 168:
   - C
   - C
-  - B
-  - D
+  - C
+  - A
 169:
   - C
   - C
   - C
-  - A
+  - B
 170:
   - C
   - C
   - C
-  - B
+  - C
 171:
   - C
   - C
   - C
-  - C
+  - D
 172:
   - C
   - C
-  - C
   - D
+  - A
 173:
   - C
   - C
   - D
-  - A
+  - B
 174:
   - C
   - C
   - D
-  - B
+  - C
 175:
   - C
   - C
   - D
-  - C
+  - D
 176:
   - C
-  - C
   - D
-  - D
+  - A
+  - A
 177:
   - C
   - D
   - A
-  - A
+  - B
 178:
   - C
   - D
   - A
-  - B
+  - C
 179:
   - C
   - D
   - A
-  - C
+  - D
 180:
   - C
   - D
+  - B
   - A
-  - D
 181:
   - C
   - D
   - B
-  - A
+  - B
 182:
   - C
   - D
   - B
-  - B
+  - C
 183:
   - C
   - D
   - B
-  - C
+  - D
 184:
   - C
   - D
-  - B
-  - D
+  - C
+  - A
 185:
   - C
   - D
   - C
-  - A
+  - B
 186:
   - C
   - D
   - C
-  - B
+  - C
 187:
   - C
   - D
   - C
-  - C
+  - D
 188:
   - C
   - D
-  - C
   - D
+  - A
 189:
   - C
   - D
   - D
-  - A
+  - B
 190:
   - C
   - D
   - D
-  - B
+  - C
 191:
   - C
   - D
   - D
-  - C
+  - D
 192:
-  - C
   - D
-  - D
-  - D
+  - A
+  - A
+  - A
 193:
   - D
   - A
   - A
-  - A
+  - B
 194:
   - D
   - A
   - A
-  - B
+  - C
 195:
   - D
   - A
   - A
-  - C
+  - D
 196:
   - D
   - A
+  - B
   - A
-  - D
 197:
   - D
   - A
   - B
-  - A
+  - B
 198:
   - D
   - A
   - B
-  - B
+  - C
 199:
   - D
   - A
   - B
-  - C
+  - D
 200:
   - D
   - A
-  - B
-  - D
+  - C
+  - A
 201:
   - D
   - A
   - C
-  - A
+  - B
 202:
   - D
   - A
   - C
-  - B
+  - C
 203:
   - D
   - A
   - C
-  - C
+  - D
 204:
   - D
   - A
-  - C
   - D
+  - A
 205:
   - D
   - A
   - D
-  - A
+  - B
 206:
   - D
   - A
   - D
-  - B
+  - C
 207:
   - D
   - A
   - D
-  - C
+  - D
 208:
   - D
+  - B
   - A
-  - D
-  - D
+  - A
 209:
   - D
   - B
   - A
-  - A
+  - B
 210:
   - D
   - B
   - A
-  - B
+  - C
 211:
   - D
   - B
   - A
-  - C
+  - D
 212:
   - D
   - B
+  - B
   - A
-  - D
 213:
   - D
   - B
   - B
-  - A
+  - B
 214:
   - D
   - B
   - B
-  - B
+  - C
 215:
   - D
   - B
   - B
-  - C
+  - D
 216:
   - D
   - B
-  - B
-  - D
+  - C
+  - A
 217:
   - D
   - B
   - C
-  - A
+  - B
 218:
   - D
   - B
   - C
-  - B
+  - C
 219:
   - D
   - B
   - C
-  - C
+  - D
 220:
   - D
   - B
-  - C
   - D
+  - A
 221:
   - D
   - B
   - D
-  - A
+  - B
 222:
   - D
   - B
   - D
-  - B
+  - C
 223:
   - D
   - B
   - D
-  - C
+  - D
 224:
   - D
-  - B
-  - D
-  - D
+  - C
+  - A
+  - A
 225:
   - D
   - C
   - A
-  - A
+  - B
 226:
   - D
   - C
   - A
-  - B
+  - C
 227:
   - D
   - C
   - A
-  - C
+  - D
 228:
   - D
   - C
+  - B
   - A
-  - D
 229:
   - D
   - C
   - B
-  - A
+  - B
 230:
   - D
   - C
   - B
-  - B
+  - C
 231:
   - D
   - C
   - B
-  - C
+  - D
 232:
   - D
   - C
-  - B
-  - D
+  - C
+  - A
 233:
   - D
   - C
   - C
-  - A
+  - B
 234:
   - D
   - C
   - C
-  - B
+  - C
 235:
   - D
   - C
   - C
-  - C
+  - D
 236:
   - D
   - C
-  - C
   - D
+  - A
 237:
   - D
   - C
   - D
-  - A
+  - B
 238:
   - D
   - C
   - D
-  - B
+  - C
 239:
   - D
   - C
   - D
-  - C
+  - D
 240:
   - D
-  - C
   - D
-  - D
+  - A
+  - A
 241:
   - D
   - D
   - A
-  - A
+  - B
 242:
   - D
   - D
   - A
-  - B
+  - C
 243:
   - D
   - D
   - A
-  - C
+  - D
 244:
   - D
   - D
+  - B
   - A
-  - D
 245:
   - D
   - D
   - B
-  - A
+  - B
 246:
   - D
   - D
   - B
-  - B
+  - C
 247:
   - D
   - D
   - B
-  - C
+  - D
 248:
   - D
   - D
-  - B
-  - D
+  - C
+  - A
 249:
   - D
   - D
   - C
-  - A
+  - B
 250:
   - D
   - D
   - C
-  - B
+  - C
 251:
   - D
   - D
   - C
-  - C
+  - D
 252:
-  - D
-  - D
-  - C
-  - D
-253:
   - D
   - D
   - D
   - A
-254:
+253:
   - D
   - D
   - D
   - B
-255:
+254:
   - D
   - D
   - D
   - C
-256:
+255:
   - D
   - D
   - D
