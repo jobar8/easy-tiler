@@ -1,7 +1,7 @@
 """Factories building tiles for the different tiling patterns."""
 
 import random
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from dataclasses import fields
 from pathlib import Path
 from typing import Any
@@ -349,6 +349,20 @@ def make_form_factory(
     return factory
 
 
+def _convert_douat_patterns(
+    pattern_numbers: Iterable[int], patterns: dict[int, list[str]]
+) -> list[int]:
+    letter_values = {'A': 0, 'B': 1, 'C': 2, 'D': 3}
+    try:
+        return [
+            letter_values[letter]
+            for pattern_number in pattern_numbers
+            for letter in patterns[pattern_number]
+        ]
+    except KeyError as exc:
+        raise ValueError(f'Invalid Douat pattern number or letter: {exc.args[0]}') from exc
+
+
 def make_douat_factory(
     tile_type: str = 'polygon',
     tile_sequence: list[int] | list[list[int]] | np.ndarray | None = None,
@@ -367,7 +381,6 @@ def make_douat_factory(
     if tile_sequence is None:
         tile_sequence = [1]
 
-    letter_values = {'A': 0, 'B': 1, 'C': 2, 'D': 3}
     pattern_grid = None
     if isinstance(tile_sequence, np.ndarray):
         if tile_sequence.ndim == 2:
@@ -380,10 +393,7 @@ def make_douat_factory(
     if pattern_grid is not None:
         if pattern_grid.ndim != 2:
             raise ValueError('tile_sequence must be one- or two-dimensional')
-        node_sequence = np.array([
-            [letter_values[letter] for pattern_number in row for letter in patterns[pattern_number]]
-            for row in pattern_grid
-        ])
+        node_sequence = np.array([_convert_douat_patterns(row, patterns) for row in pattern_grid])
         return make_node_factory(
             tile_type=tile_type,
             node_sequence=node_sequence,
@@ -395,11 +405,7 @@ def make_douat_factory(
             **kwargs,
         )
 
-    sequence = [
-        letter_values[letter]
-        for pattern_number in tile_sequence
-        for letter in patterns[pattern_number]
-    ]
+    sequence = _convert_douat_patterns(tile_sequence, patterns)  # ty: ignore[invalid-argument-type]
 
     return make_sequence_factory(
         tile_type=tile_type,

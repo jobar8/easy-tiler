@@ -275,10 +275,10 @@ def test_make_sequence_factory_supports_tile_type(tile_type):
 @pytest.mark.parametrize(
     ('pattern_numbers', 'expected_rotations'),
     [
-        ([1], [0, 0, 0, 0]),
-        ([2], [0, 0, 0, 1]),
-        ([256], [3, 3, 3, 3]),
-        ([1, 2], [0, 0, 0, 0, 0, 0, 0, 1]),
+        ([0], [0, 0, 0, 0]),
+        ([1], [0, 0, 0, 1]),
+        ([255], [3, 3, 3, 3]),
+        ([0, 1], [0, 0, 0, 0, 0, 0, 0, 1]),
     ],
 )
 def test_make_douat_factory_converts_patterns_to_rotations(pattern_numbers, expected_rotations):
@@ -296,8 +296,8 @@ def test_make_douat_factory_converts_patterns_to_rotations(pattern_numbers, expe
 @pytest.mark.parametrize(
     'pattern_grid',
     [
-        np.array([[1, 2], [3, 4]]),
-        [[1, 2], [3, 4]],
+        np.array([[0, 1], [2, 3]]),
+        [[0, 1], [2, 3]],
     ],
 )
 def test_make_douat_factory_uses_node_factory_for_2d_pattern_array(pattern_grid):
