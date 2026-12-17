@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+import numpy as np
+
 from easy_tiler.factories import make_douat_factory
 from easy_tiler.grid import Grid
 from easy_tiler.io import save_png, save_svg
@@ -10,25 +12,37 @@ cwd = Path(__file__).parents[1]
 
 
 def run_douat_demo():
-    grid = Grid(12, 12, x_size=60, y_size=60)
+    grid = Grid(24, 24, x_size=60, y_size=60)
 
     factory = make_douat_factory(
-        tile_type='riley',
+        tile_type='truchet',
         side_length=0.8,
-        tile_sequence=[55, 56],
-        # tile_sequence=[0, 1, 2],
-        sequence_length=4,
+        # tile_sequence=[
+        #     [77, 115, 207],
+        #     [182, 217, 162],
+        #     [213, 142, 233],
+        #     [154, 217, 154],
+        #     [116, 115, 51],
+        #     [218, 217, 153],
+        #     [141, 142, 206],
+        #     [39, 40, 104],
+        #     [205, 142, 205],
+        #     [130, 217, 190],
+        #     [225, 142, 245],
+        #     [26, 40, 156],
+        # ],
+        tile_sequence=[2, 1, 2],
         # primary_color='blue',
         # primary_color='roll',
-        # primary_color='sequence',
-        primary_color='random',
+        primary_color='sequence',
+        # primary_color='random',
         # primary_color=['red', 'orange', 'orange', 'pink'],
         # secondary_color='roll',
         secondary_color='white',
         # secondary_color=['yellow', 'green', 'pink', 'white'],
         palette='glasbey_light',
         # palette='Standard',
-        num_colors=16,
+        num_colors=48,
         radius=1.5,
         inner_radius=0.15,
         gridlines=False,

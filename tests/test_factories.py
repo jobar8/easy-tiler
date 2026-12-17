@@ -293,6 +293,24 @@ def test_make_douat_factory_converts_patterns_to_rotations(pattern_numbers, expe
     )
 
 
+@pytest.mark.parametrize(
+    'pattern_grid',
+    [
+        np.array([[1, 2], [3, 4]]),
+        [[1, 2], [3, 4]],
+    ],
+)
+def test_make_douat_factory_uses_node_factory_for_2d_pattern_array(pattern_grid):
+    factory = make_douat_factory(
+        tile_sequence=pattern_grid,
+        primary_color='blue',
+        secondary_color='white',
+    )
+
+    assert [factory(x, 0).config.rotation_index for x in range(8)] == [0, 0, 0, 0, 0, 0, 0, 1]
+    assert [factory(x, 1).config.rotation_index for x in range(8)] == [0, 0, 0, 2, 0, 0, 0, 3]
+
+
 @pytest.mark.parametrize('tile_type', ['cairo', 'pentagon'])
 def test_make_node_factory_supports_tile_type(tile_type):
     factory = make_node_factory(
